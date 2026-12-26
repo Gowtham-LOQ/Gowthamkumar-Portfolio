@@ -2,22 +2,20 @@
 
 const projects = [
   {
-    title: "NLU-Based Chatbot",
+    title: "Smart CSV Analyzer & AI Business Insights Bot",
     description:
-      "Detects user intent with natural language understanding instead of keyword or pattern matching, focusing on context for more human-like conversation.",
-    image: "assets/mockups/chatbot-notebook.svg",
-    imageAlt: "Illustrative placeholder of a chatbot conversation and intent analysis interface",
-    technologies: ["Natural Language Understanding", "Intent Detection"],
-    url: "#",
+      "Loads CSV files for a preview, row and column counts, missing values, and summary statistics. Gemini answers questions using summary statistics rather than raw data; users can select models available to their API key, and temporary failures receive bounded retries.",
+    image: "assets/mockups/csv-analyzer.svg",
+    imageAlt: "Illustrative data summary and business insights interface for the CSV analyzer project",
+    technologies: ["Python", "Pandas", "Streamlit", "Google Gemini API"],
   },
   {
-    title: "Centralized Learning Management System",
+    title: "Document Intelligence & NLP Assistant",
     description:
-      "A responsive web app (HTML, CSS, JavaScript) with a unified dashboard for delivering and tracking learning content.",
-    image: "assets/mockups/learning-dashboard.svg",
-    imageAlt: "Illustrative placeholder of a centralized learning dashboard",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    url: "https://github.com/Gowtham-LOQ/Design-and-Development-of-a-Centralized-Learning-Management-System-with-Integrated-Dashboard.git",
+      "Extracts PDF, DOCX, and TXT text, with document previews, Gemini summaries, key points, and source-grounded answers. Handles unreadable or scanned PDFs, empty documents, and API errors.",
+    image: "assets/mockups/document-assistant.svg",
+    imageAlt: "Illustrative document summary and source-grounded question-and-answer interface",
+    technologies: ["Python", "Streamlit", "Gemini API", "PyPDF", "python-docx"],
   },
 ];
 
@@ -25,7 +23,6 @@ const projectList = document.querySelector("#project-list");
 if (projectList) {
   projectList.innerHTML = projects.map((project) => `
     <article class="project-card">
-      <!-- Replace this placeholder graphic with a screenshot of the project. -->
       <img class="project-image" src="${project.image}" alt="${project.imageAlt}" loading="lazy">
       <div class="project-content">
         <h3>${project.title}</h3>
@@ -33,7 +30,6 @@ if (projectList) {
         <ul class="tag-list" aria-label="Technologies">
           ${project.technologies.map((technology) => `<li>${technology}</li>`).join("")}
         </ul>
-        <a class="button button-secondary" href="${project.url}"${project.url === "#" ? ' aria-label="View on GitHub (replace placeholder link)"' : ' target="_blank" rel="noopener noreferrer"'}>View on GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   `).join("");
@@ -64,7 +60,7 @@ if (menuToggle && navLinks) {
 
 const roleText = document.querySelector(".role-text");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-const roles = ["Data Analyst", "Python Developer", "Problem Solver"];
+const roles = ["Data Analysis", "Python", "Streamlit", "SQL"];
 if (roleText && !reducedMotion.matches) {
   let roleIndex = 0;
   let characterIndex = roles[roleIndex].length;

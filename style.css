@@ -209,7 +209,7 @@ img {
   position: relative;
   display: grid;
   min-height: min(760px, calc(100svh - 76px));
-  grid-template-columns: 1fr 1.15fr 1fr;
+  grid-template-columns: 1.1fr 1fr 1.1fr;
   align-items: center;
   padding-block: 3rem;
   isolation: isolate;
@@ -245,7 +245,7 @@ img {
 
 .hero-name h1 {
   margin: 0;
-  font-size: clamp(3.5rem, 7.3vw, 6.7rem);
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
   font-weight: 800;
   letter-spacing: -.075em;
   line-height: .91;
@@ -401,6 +401,26 @@ img {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.skill-group {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, .07);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.skill-group h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
 }
 
 .skill-list li {
@@ -579,6 +599,13 @@ img {
   gap: .9rem;
 }
 
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: .5rem;
+}
+
 .contact-link {
   color: var(--muted);
   transition: color .2s ease;
@@ -688,7 +715,7 @@ img {
   }
 
   .hero-name h1 {
-    font-size: clamp(3.8rem, 12vw, 5.5rem);
+    font-size: clamp(2.1rem, 10vw, 4.5rem);
   }
 
   .hero-portrait {
@@ -720,6 +747,10 @@ img {
     padding-block: 4.5rem;
   }
 
+  .skill-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .contact-section {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -734,6 +765,10 @@ img {
 
   .about-cards,
   .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-groups {
     grid-template-columns: 1fr;
   }
 

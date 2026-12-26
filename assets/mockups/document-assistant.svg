@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="654" viewBox="0 0 1200 654" fill="none">
+  <rect width="1200" height="654" rx="24" fill="#171526"/>
+  <rect x="1" y="1" width="1198" height="652" rx="23" stroke="#8B6CF0" stroke-opacity=".28" stroke-width="2"/>
+  <rect x="48" y="44" width="1104" height="566" rx="18" fill="#11101C"/>
+  <path d="M48 62a18 18 0 0 1 18-18h1068a18 18 0 0 1 18 18v42H48V62Z" fill="#211D35"/>
+  <circle cx="78" cy="73" r="7" fill="#F07891"/>
+  <circle cx="104" cy="73" r="7" fill="#E8BE73"/>
+  <circle cx="130" cy="73" r="7" fill="#8B6CF0"/>
+  <text x="84" y="147" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="26" font-weight="700">Document assistant</text>
+  <rect x="82" y="174" width="316" height="364" rx="14" fill="#171526"/>
+  <text x="110" y="215" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">DOCUMENT PREVIEW</text>
+  <path d="M128 249h146l38 38v188H128V249Z" fill="#211D35"/>
+  <path d="M274 249v40h38" fill="#302B40"/>
+  <path d="M274 249v40h38" stroke="#8B6CF0" stroke-opacity=".65" stroke-width="2"/>
+  <rect x="151" y="321" width="139" height="9" rx="4" fill="#C8BBFF" fill-opacity=".85"/>
+  <rect x="151" y="346" width="118" height="7" rx="3" fill="#A9A7BD" fill-opacity=".75"/>
+  <rect x="151" y="366" width="139" height="7" rx="3" fill="#A9A7BD" fill-opacity=".75"/>
+  <rect x="151" y="386" width="128" height="7" rx="3" fill="#A9A7BD" fill-opacity=".75"/>
+  <rect x="151" y="430" width="83" height="24" rx="12" fill="#30264E"/>
+  <text x="168" y="447" fill="#C8BBFF" font-family="Arial,sans-serif" font-size="12">PDF / DOCX / TXT</text>
+  <rect x="426" y="174" width="672" height="168" rx="14" fill="#171526"/>
+  <text x="458" y="215" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">DOCUMENT SUMMARY</text>
+  <rect x="458" y="245" width="584" height="10" rx="5" fill="#C8BBFF" fill-opacity=".85"/>
+  <rect x="458" y="273" width="548" height="9" rx="4" fill="#A9A7BD" fill-opacity=".75"/>
+  <rect x="458" y="297" width="568" height="9" rx="4" fill="#A9A7BD" fill-opacity=".75"/>
+  <rect x="426" y="366" width="672" height="172" rx="14" fill="#171526"/>
+  <text x="458" y="407" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">SOURCE-GROUNDED ANSWER</text>
+  <rect x="458" y="434" width="584" height="64" rx="12" fill="#211D35"/>
+  <circle cx="485" cy="466" r="7" fill="#8B6CF0"/>
+  <rect x="505" y="460" width="500" height="11" rx="5" fill="#E9E4FF" fill-opacity=".85"/>
+  <text x="458" y="520" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="13">Answers grounded in the uploaded document</text>
+</svg>

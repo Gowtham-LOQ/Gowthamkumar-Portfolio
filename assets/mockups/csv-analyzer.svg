@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="654" viewBox="0 0 1200 654" fill="none">
+  <rect width="1200" height="654" rx="24" fill="#171526"/>
+  <rect x="1" y="1" width="1198" height="652" rx="23" stroke="#8B6CF0" stroke-opacity=".28" stroke-width="2"/>
+  <rect x="48" y="44" width="1104" height="566" rx="18" fill="#11101C"/>
+  <path d="M48 62a18 18 0 0 1 18-18h1068a18 18 0 0 1 18 18v42H48V62Z" fill="#211D35"/>
+  <circle cx="78" cy="73" r="7" fill="#F07891"/>
+  <circle cx="104" cy="73" r="7" fill="#E8BE73"/>
+  <circle cx="130" cy="73" r="7" fill="#8B6CF0"/>
+  <text x="84" y="147" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="26" font-weight="700">CSV analysis</text>
+  <rect x="82" y="174" width="478" height="364" rx="14" fill="#171526"/>
+  <text x="110" y="215" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">DATA OVERVIEW</text>
+  <rect x="110" y="237" width="126" height="74" rx="10" fill="#211D35"/>
+  <rect x="253" y="237" width="126" height="74" rx="10" fill="#211D35"/>
+  <rect x="396" y="237" width="136" height="74" rx="10" fill="#211D35"/>
+  <text x="126" y="266" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="13">ROWS</text>
+  <text x="126" y="294" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="700">1,240</text>
+  <text x="269" y="266" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="13">COLUMNS</text>
+  <text x="269" y="294" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="700">12</text>
+  <text x="412" y="266" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="13">MISSING</text>
+  <text x="412" y="294" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="700">18</text>
+  <text x="110" y="354" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">SUMMARY STATISTICS</text>
+  <rect x="110" y="375" width="422" height="1" fill="#302B40"/>
+  <rect x="110" y="396" width="180" height="12" rx="6" fill="#302B40"/>
+  <rect x="110" y="396" width="138" height="12" rx="6" fill="#8B6CF0"/>
+  <rect x="110" y="432" width="250" height="12" rx="6" fill="#302B40"/>
+  <rect x="110" y="432" width="204" height="12" rx="6" fill="#A18AF5"/>
+  <rect x="110" y="468" width="310" height="12" rx="6" fill="#302B40"/>
+  <rect x="110" y="468" width="170" height="12" rx="6" fill="#5B3FD1"/>
+  <rect x="588" y="174" width="510" height="364" rx="14" fill="#171526"/>
+  <text x="620" y="215" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">BUSINESS QUESTION</text>
+  <rect x="620" y="237" width="446" height="64" rx="12" fill="#28223E"/>
+  <text x="642" y="265" fill="#E9E4FF" font-family="Arial,sans-serif" font-size="15">What stands out in these sales</text>
+  <text x="642" y="286" fill="#E9E4FF" font-family="Arial,sans-serif" font-size="15">summary statistics?</text>
+  <text x="620" y="346" fill="#A9A7BD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">GEMINI INSIGHTS</text>
+  <rect x="620" y="369" width="446" height="130" rx="12" fill="#211D35"/>
+  <circle cx="646" cy="398" r="6" fill="#8B6CF0"/>
+  <rect x="664" y="392" width="342" height="11" rx="5" fill="#C8BBFF" fill-opacity=".85"/>
+  <circle cx="646" cy="432" r="6" fill="#8B6CF0"/>
+  <rect x="664" y="426" width="300" height="11" rx="5" fill="#A9A7BD" fill-opacity=".8"/>
+  <circle cx="646" cy="466" r="6" fill="#8B6CF0"/>
+  <rect x="664" y="460" width="370" height="11" rx="5" fill="#A9A7BD" fill-opacity=".8"/>
+</svg>
