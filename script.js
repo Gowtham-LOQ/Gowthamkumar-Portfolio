@@ -59,37 +59,38 @@ if (menuToggle && navLinks) {
 }
 
 const roleText = document.querySelector(".role-text");
+const roleLine = document.querySelector(".role-line");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-const roles = ["Data Analysis", "Python", "Streamlit", "SQL"];
-if (roleText && !reducedMotion.matches) {
-  let roleIndex = 0;
-  let characterIndex = roles[roleIndex].length;
-  let deleting = true;
+const role = "Business Analyst";
+if (roleText) {
+  if (reducedMotion.matches) {
+    roleText.textContent = role;
+  } else {
+    roleText.textContent = "";
+    if (roleLine) roleLine.classList.add("is-typing");
 
-  const typeNextCharacter = () => {
-    if (reducedMotion.matches) {
-      roleText.textContent = roles[0];
-      return;
-    }
+    let characterIndex = 0;
+    const typeNextCharacter = () => {
+      if (reducedMotion.matches) {
+        roleText.textContent = role;
+        if (roleLine) roleLine.classList.remove("is-typing");
+        return;
+      }
 
-    const currentRole = roles[roleIndex];
-    characterIndex += deleting ? -1 : 1;
-    roleText.textContent = currentRole.slice(0, characterIndex);
+      characterIndex += 1;
+      roleText.textContent = role.slice(0, characterIndex);
 
-    let delay = deleting ? 55 : 95;
-    if (characterIndex === 0) {
-      deleting = false;
-      roleIndex = (roleIndex + 1) % roles.length;
-      delay = 350;
-    } else if (characterIndex === roles[roleIndex].length) {
-      deleting = true;
-      delay = 1400;
-    }
+      if (characterIndex < role.length) {
+        window.setTimeout(typeNextCharacter, 95);
+      } else if (roleLine) {
+        window.setTimeout(() => {
+          roleLine.classList.remove("is-typing");
+        }, 350);
+      }
+    };
 
-    window.setTimeout(typeNextCharacter, delay);
-  };
-
-  window.setTimeout(typeNextCharacter, 1400);
+    window.setTimeout(typeNextCharacter, 350);
+  }
 }
 
 const customCursor = document.querySelector(".custom-cursor");

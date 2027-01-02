@@ -284,15 +284,23 @@ img {
 
 .role-line {
   display: inline-flex;
+  width: 100%;
   max-width: 100%;
   align-items: center;
   justify-content: flex-end;
   margin: 0;
-  font-size: clamp(2.5rem, 5.1vw, 4.8rem);
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
   font-weight: 700;
   letter-spacing: -.07em;
   line-height: 1.08;
   white-space: nowrap;
+}
+
+.role-text {
+  display: inline-block;
+  max-width: calc(100% - 3px - .13em);
+  overflow: hidden;
+  text-align: left;
 }
 
 .typing-cursor {
@@ -301,6 +309,11 @@ img {
   flex: 0 0 3px;
   margin-left: .13em;
   background: var(--accent);
+  opacity: 0;
+}
+
+.role-line.is-typing .typing-cursor {
+  opacity: 1;
   animation: cursor-blink .8s steps(2, start) infinite;
 }
 
